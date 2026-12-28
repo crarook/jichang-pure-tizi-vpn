@@ -5,6 +5,8 @@
 [![初云标准版](https://img.shields.io/badge/初云-168GB_每月_·12元每月_·99元每年-00856a?style=for-the-badge)](https://jc.crarook.top/)
 [![Flybit 注册送 2 GB](https://img.shields.io/badge/Flybit-注册送_2_GB_·_9_折码_flybit-2563eb?style=for-the-badge)](https://jc.crarook.top/flybit)
 
+**[ChatGPT Plus 官方直充 128 元｜成品号 88 元｜Gemini Pro 官方直充 138 元](https://github.com/jiangliheng/chatgpt-plus-codex-daichong)**
+
 ## 快速结论｜2027 年机场推荐怎么选？
 
 - **日常用 AI、看视频或下载大文件**，选 [初云机场](#初云机场)。标准版每月 168 GB, 12元每月，99元每年。台湾直连节点 [IPure](https://ipure.dev/) 纯净度 **100 分**，美国节点实测下载速度最高可达到 **50 MB/s**。
